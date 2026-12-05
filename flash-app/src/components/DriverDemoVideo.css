@@ -1,0 +1,35 @@
+.driver-demo {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 22rem;
+}
+
+@media (min-width: 640px) {
+  .driver-demo { max-width: 26rem; }
+}
+
+@media (min-width: 960px) {
+  .driver-demo { max-width: 28rem; }
+}
+
+.driver-demo__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Space is reserved before the video loads, so nothing on the page jumps. */
+  aspect-ratio: 1080 / 1350;
+  /* Never crop or zoom the picture. */
+  object-fit: contain;
+  /* The video's own background is the page colour (#080808) and its edges
+     are already faded to it inside the file. The soft oval mask lets the
+     section's background glow show through around the phone, so there is
+     never a visible box. The phone itself always stays inside the fully
+     opaque middle (checked on every frame: it never reaches past 90% of the
+     way to the edge; the mask starts fading at about 91%). */
+  background: var(--flash-black);
+  -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 50%, #000 88%, transparent 100%);
+  mask-image: radial-gradient(ellipse 52% 52% at 50% 50%, #000 88%, transparent 100%);
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
