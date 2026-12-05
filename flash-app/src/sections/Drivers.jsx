@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import Reveal from '../components/Reveal';
-import OrderCard from '../components/OrderCard';
-import { IconDriver } from '../components/icons';
+import DriverDemoVideo from '../components/DriverDemoVideo';
 import './PartnerSection.css';
 
 export default function Drivers() {
@@ -9,18 +8,7 @@ export default function Drivers() {
     <section id="drivers" className="partner partner--reverse">
       <div className="container partner__grid">
         <Reveal delay={160} className="partner__visual">
-          <OrderCard
-            eyebrow="Driver App"
-            pill="Nearby Order"
-            title="Pickup 1.2 km away"
-            meta="Walmer &rarr; Summerstrand"
-            icon={<IconDriver width="20" height="20" />}
-            rows={[
-              { label: 'Deliveries today', value: '7' },
-              { label: 'Availability', value: 'Online' },
-              { label: "Today's earnings", value: 'R 860', accent: true },
-            ]}
-          />
+          <DriverDemoVideo />
         </Reveal>
 
         <Reveal className="partner__copy">
