@@ -7,9 +7,9 @@ export const HOW_IT_WORKS_TRACKS = [
     tagline: 'Shop. Order. Track. Receive.',
     cta: { label: 'Download Flash', href: '/#waitlist' },
     steps: [
-      { title: 'Download the App', body: 'Get Flash on iOS or Android. Create your account in under two minutes \u2014 no credit card required to browse.' },
+      { title: 'Download the App', body: 'Get Flash on iPhone (a free beta through Apple TestFlight; Android is coming). Create your account in under two minutes \u2014 no credit card required to browse.' },
       { title: 'Browse Local Sellers', body: 'Discover curated clothing from verified local sellers in your city. Filter by style, size, and estimated delivery window.' },
-      { title: 'Pay Securely', body: 'Check out with card or EFT. Your payment is held safely until the delivery is confirmed \u2014 you\u2019re protected throughout.' },
+      { title: 'Pay Securely', body: 'Check out securely by card through Paystack. You see the full price, delivery included, before you pay.' },
       { title: 'Track in Real Time', body: 'Watch your driver on the live map from pickup to your door. You\u2019ll know exactly when your order arrives.' },
     ],
   },
@@ -31,10 +31,10 @@ export const HOW_IT_WORKS_TRACKS = [
     tagline: 'Accept. Collect. Deliver. Earn.',
     cta: { label: 'Start Driving', href: '/drivers' },
     steps: [
-      { title: 'Sign Up & Verify', body: 'Register as a Flash driver, submit your licence and vehicle details, and pass a quick background check.' },
+      { title: 'Sign Up & Verify', body: 'Download the Flash Driver app on iPhone, sign up, and upload your ID, licence, police clearance, photo and vehicle registration. We review every driver.' },
       { title: 'Go Online', body: 'Open the driver app and set yourself as available. Orders in your area are matched to you automatically in real time.' },
       { title: 'Collect & Deliver', body: 'Navigate to the seller\u2019s address, collect the parcel, and deliver it to the customer. The app guides you every step of the way.' },
-      { title: 'Confirm & Earn', body: 'Confirm delivery in the app. Your earnings are credited instantly to your Flash wallet \u2014 withdraw whenever you like.' },
+      { title: 'Confirm & Earn', body: 'Confirm delivery with the customer\u2019s delivery code. Your earnings show in your Flash wallet and are paid into your bank account.' },
     ],
   },
 ];

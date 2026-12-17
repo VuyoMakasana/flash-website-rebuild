@@ -4,8 +4,8 @@ export const FAQ_ITEMS = [
     a: 'FLASH is a same-day clothing delivery platform. It connects local clothing sellers, delivery drivers and customers in Gqeberha (Port Elizabeth) so an order placed in the morning can be worn the same evening.',
   },
   {
-    q: 'Where is FLASH launching?',
-    a: 'FLASH is launching first in Gqeberha (Port Elizabeth), South Africa. There is no date for other cities yet.',
+    q: 'Where is FLASH available?',
+    a: 'FLASH is live in beta in Gqeberha (Port Elizabeth), South Africa. There is no date for other cities yet.',
   },
   {
     q: 'How does same-day delivery work?',
@@ -13,15 +13,15 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'How can my store join FLASH?',
-    a: 'Clothing sellers in Gqeberha can apply to sell on FLASH ahead of launch. Head to the Stores section to start an application.',
+    a: 'Clothing sellers in Gqeberha can apply to sell on FLASH. Head to the Stores section to start an application.',
   },
   {
     q: 'How can I become a FLASH driver?',
-    a: 'Drivers in Gqeberha can apply ahead of launch through the Drivers section. Requirements and onboarding details will be shared during the application process.',
+    a: 'Download the FLASH Driver app on iPhone at flashdelivery.co.za/download, sign up and upload your documents in the app. We review every driver before they can take orders.',
   },
   {
-    q: 'When is FLASH launching?',
-    a: 'FLASH has not launched publicly yet. An exact date has not been finalized — joining the list is the fastest way to hear first.',
+    q: 'Can I use FLASH now?',
+    a: 'Yes. FLASH is in beta on iPhone in Gqeberha. Get the app at flashdelivery.co.za/download. Android is coming — join the list to hear first.',
   },
 ];
 

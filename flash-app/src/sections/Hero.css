@@ -79,6 +79,17 @@
   .hero__cta-row { justify-content: flex-start; }
 }
 
+.hero__note {
+  margin-top: var(--space-4);
+  color: var(--flash-gray-500);
+  font-size: var(--text-xs);
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+@media (min-width: 960px) {
+  .hero__note { text-align: left; }
+}
+
 .hero__location {
   display: flex;
   align-items: center;

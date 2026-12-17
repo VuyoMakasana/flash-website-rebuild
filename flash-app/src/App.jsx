@@ -20,6 +20,7 @@ import CookiesPage from './pages/CookiesPage';
 import SecurityPage from './pages/SecurityPage';
 import AccessibilityPage from './pages/AccessibilityPage';
 import NotFoundPage from './pages/NotFoundPage';
+import DownloadPage from './pages/DownloadPage';
 
 export default function App() {
   return (
@@ -52,6 +53,10 @@ export default function App() {
           <Route path="/cookies" element={<CookiesPage />} />
           <Route path="/security" element={<SecurityPage />} />
           <Route path="/accessibility" element={<AccessibilityPage />} />
+          <Route path="/download" element={<DownloadPage />} />
+          {/* Short aliases people can type or say out loud. */}
+          <Route path="/app" element={<DownloadPage />} />
+          <Route path="/get" element={<DownloadPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

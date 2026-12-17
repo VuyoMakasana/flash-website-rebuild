@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Reveal from '../components/Reveal';
 import AppDemoVideo from '../components/AppDemoVideo';
 import { IconBolt, IconPin } from '../components/icons';
@@ -13,7 +14,7 @@ export default function Hero() {
         <div className="hero__copy">
           <Reveal className="section-eyebrow">
             <IconBolt width="12" height="12" aria-hidden="true" />
-            Coming soon to Gqeberha
+            Now on iPhone in Gqeberha
           </Reveal>
 
           <Reveal as="h1" delay={80} className="hero__title">
@@ -26,8 +27,12 @@ export default function Hero() {
           </Reveal>
 
           <Reveal delay={320} className="hero__cta-row">
-            <a className="btn btn--primary btn--lg" href="#waitlist">Get Early Access</a>
+            <Link className="btn btn--primary btn--lg" to="/download">Get the iPhone App</Link>
             <a className="btn btn--ghost" href="#story">See how it works</a>
+          </Reveal>
+
+          <Reveal delay={380} className="hero__note">
+            Free beta through Apple TestFlight &middot; Android coming soon
           </Reveal>
 
           <Reveal delay={420} className="hero__location">

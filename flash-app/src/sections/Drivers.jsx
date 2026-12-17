@@ -20,6 +20,7 @@ export default function Drivers() {
           </p>
           <div className="partner__cta">
             <Link className="btn btn--primary" to="/drivers">Drive With FLASH</Link>
+            <Link className="btn btn--ghost" to="/download#driver">Get the Driver App</Link>
           </div>
         </Reveal>
       </div>

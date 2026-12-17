@@ -9,8 +9,8 @@ export const PRESS_FACTS = [
   { label: 'Founded', value: '2026, Gqeberha, Port Elizabeth, South Africa' },
   { label: 'Founder & CEO', value: 'Vuyo Makasana' },
   { label: 'Category', value: 'Same-day clothing delivery' },
-  { label: 'Launch market', value: 'Gqeberha, Port Elizabeth \u2014 coming soon' },
-  { label: 'Platform', value: 'iOS & Android mobile apps' },
+  { label: 'Launch market', value: 'Gqeberha, Port Elizabeth \u2014 iPhone beta live' },
+  { label: 'Platform', value: 'iPhone apps (beta via TestFlight); Android coming later' },
   { label: 'Stakeholders', value: 'Customers, Sellers, Drivers' },
 ];
 

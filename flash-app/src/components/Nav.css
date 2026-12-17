@@ -70,6 +70,13 @@
 @media (min-width: 640px) {
   .nav__soon { display: inline-flex; }
 }
+.nav__getapp { transition: background var(--dur-base) var(--ease-out), color var(--dur-base) var(--ease-out); }
+.nav__getapp:hover {
+  background: var(--flash-amber-400);
+  color: var(--flash-black);
+}
+
+.nav__panel .nav__panel-getapp { color: var(--flash-amber-400); }
 
 .nav__toggle {
   background: none;

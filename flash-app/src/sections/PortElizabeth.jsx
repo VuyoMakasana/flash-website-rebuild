@@ -12,7 +12,7 @@ export default function PortElizabeth() {
         <Reveal delay={320} className="origin__meta">
           <span>Gqeberha, South Africa</span>
           <span className="origin__dot" aria-hidden="true" />
-          <span>Coming Soon</span>
+          <span>Now on iPhone</span>
         </Reveal>
       </div>
     </section>

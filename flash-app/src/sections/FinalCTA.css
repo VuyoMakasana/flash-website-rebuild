@@ -18,8 +18,22 @@
   text-transform: uppercase;
 }
 
+.final-cta__app {
+  margin-top: var(--space-10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+.final-cta__hint {
+  color: var(--flash-gray-400);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  max-width: 26rem;
+}
+
 .final-cta__form {
-  margin-top: var(--space-12);
+  margin-top: var(--space-10);
   display: flex;
   flex-direction: column;
   align-items: center;
