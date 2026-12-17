@@ -70,7 +70,7 @@ export default function Nav() {
           </nav>
 
           <div className="nav__actions">
-            <span className="nav__soon">Coming Soon</span>
+            <Link to="/download" className="nav__soon nav__getapp">Get the App</Link>
             <AudioControl />
             <button
               ref={toggleRef}
@@ -94,13 +94,16 @@ export default function Nav() {
         onClick={() => setOpen(false)}
       >
         <nav aria-label="Mobile" onClick={(e) => e.stopPropagation()}>
+          <Link to="/download" className="nav__panel-getapp" onClick={handleLinkClick}>
+            Get the App
+          </Link>
           {LINKS.map((link) => (
             <Link key={link.href} to={link.href} onClick={handleLinkClick}>
               {link.label}
             </Link>
           ))}
         </nav>
-        <span className="nav__panel-tag">Port Elizabeth, South Africa — Coming Soon</span>
+        <span className="nav__panel-tag">Port Elizabeth, South Africa — Now on iPhone (beta)</span>
       </div>
     </header>
   );

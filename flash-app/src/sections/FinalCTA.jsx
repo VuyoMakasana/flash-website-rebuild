@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Reveal from '../components/Reveal';
 import { API_BASE } from '../config/api';
 import './FinalCTA.css';
@@ -44,16 +45,23 @@ export default function FinalCTA() {
     <section id="waitlist" className="final-cta">
       <div className="container final-cta__inner">
         <Reveal as="h2" className="final-cta__headline">
-          The wait is
-          <br />almost over.
+          Now on iPhone.
+          <br />Android next.
         </Reveal>
         <Reveal delay={100} className="final-cta__sub">
-          FLASH · Port Elizabeth, South Africa · Coming Soon
+          FLASH · Gqeberha, South Africa · iPhone beta
+        </Reveal>
+
+        <Reveal delay={140} className="final-cta__app">
+          <Link className="btn btn--primary btn--lg" to="/download">Get the iPhone App</Link>
+          <p className="final-cta__hint">
+            On Android, or the beta is full? Join the list below and we&rsquo;ll email you first.
+          </p>
         </Reveal>
 
         {status === 'success' ? (
           <Reveal delay={180} className="final-cta__success" role="status">
-            You&rsquo;re on the list. We&rsquo;ll email you the moment FLASH launches in Gqeberha.
+            You&rsquo;re on the list. We&rsquo;ll email you when Flash reaches Android or a beta spot opens.
           </Reveal>
         ) : (
           <Reveal delay={180} as="form" className="final-cta__form" onSubmit={handleSubmit}>

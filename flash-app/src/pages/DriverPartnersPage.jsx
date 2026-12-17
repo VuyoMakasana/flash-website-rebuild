@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import PageHeader from '../components/PageHeader';
 import Reveal from '../components/Reveal';
 import StatRow from '../components/StatRow';
@@ -53,12 +54,30 @@ export default function DriverPartnersPage() {
         </div>
       </section>
 
-      <section id="apply">
+      <section id="get-the-app">
         <div className="container">
-          <Reveal className="section-eyebrow">Apply Now</Reveal>
-          <Reveal as="h2" delay={80} className="section-heading">Start your driver application.</Reveal>
+          <Reveal className="section-eyebrow">Apply in the App</Reveal>
+          <Reveal as="h2" delay={80} className="section-heading">Sign up in the Flash Driver app.</Reveal>
           <Reveal delay={140} className="section-lede" style={{ marginLeft: 0 }}>
-            Fill in your details and we&rsquo;ll be in touch.
+            On iPhone? Download the Flash Driver app (free, in beta through Apple TestFlight),
+            create your account and upload your documents there. We review every driver
+            before they can take orders.
+          </Reveal>
+          <div style={{ marginTop: 'var(--space-10)' }}>
+            <Reveal delay={200}>
+              <Link className="btn btn--primary btn--lg" to="/download#driver">Get the Driver App</Link>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section id="apply" className="section--alt">
+        <div className="container">
+          <Reveal className="section-eyebrow">No iPhone Yet?</Reveal>
+          <Reveal as="h2" delay={80} className="section-heading">Leave your details.</Reveal>
+          <Reveal delay={140} className="section-lede" style={{ marginLeft: 0 }}>
+            The Flash Driver app is iPhone-only for now, with Android coming later. Leave your
+            details and we&rsquo;ll be in touch.
           </Reveal>
 
           <div style={{ marginTop: 'var(--space-12)' }}>

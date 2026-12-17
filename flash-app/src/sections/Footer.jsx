@@ -10,6 +10,7 @@ const COMPANY = [
 ];
 
 const PRODUCT = [
+  { to: '/download', label: 'Get the App' },
   { to: '/how-it-works', label: 'How It Works' },
   { to: '/stores', label: 'Sell on Flash' },
   { to: '/drivers', label: 'Drive with Flash' },
@@ -32,7 +33,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="footer__wordmark">FLASH</Link>
             <p className="footer__location">
-              Gqeberha, Port Elizabeth<br />South Africa<br />Coming Soon
+              Gqeberha, Port Elizabeth<br />South Africa<br />Now on iPhone (beta)
             </p>
           </div>
 

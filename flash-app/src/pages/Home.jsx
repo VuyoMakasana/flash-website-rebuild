@@ -14,7 +14,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export default function Home() {
   usePageMeta(
     'FLASH — Same-Day Clothing Delivery | Port Elizabeth, South Africa',
-    'FLASH is a same-day clothing delivery platform launching in Gqeberha, Port Elizabeth. Local sellers, local drivers, delivered today. Coming soon.'
+    'FLASH is a same-day clothing delivery platform in Gqeberha, Port Elizabeth. Local sellers, local drivers, delivered today. Now in beta on iPhone.'
   );
 
   return (

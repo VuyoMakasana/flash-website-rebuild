@@ -8,7 +8,8 @@ export const FAQ_SECTIONS = [
     category: "For Customers",
     items: [
       { q: "What is Flash?", a: "Flash is a same-day clothing delivery platform that connects customers with local clothing sellers in South Africa. You browse clothing in the Flash app, place an order, and a nearby Flash driver picks it up from the seller and delivers it to your door \u2014 all on the same day." },
-      { q: "Which cities does Flash operate in?", a: "Flash is launching first in Gqeberha (Port Elizabeth). There's no confirmed date yet for other South African cities — sign up in the app to be notified as Flash expands." },
+      { q: "Which cities does Flash operate in?", a: "Flash is live in beta in Gqeberha (Port Elizabeth). There's no confirmed date yet for other South African cities — sign up in the app to be notified as Flash expands." },
+      { q: "How do I get the Flash app?", a: "Flash is in beta on iPhone through Apple\u2019s TestFlight. Go to flashdelivery.co.za/download on your iPhone, install TestFlight, then tap the Flash app. It\u2019s free. Android is coming later." },
       { q: "How fast is same-day delivery?", a: "Orders placed before our daily cut-off time (shown in the app) are delivered the same day, typically within 2\u20134 hours of placing your order. Exact windows depend on seller location and driver availability in your area." },
       { q: "How do I track my order?", a: "Once your order is collected by a driver, you'll see them on a live map in the Flash app. You'll also receive push notifications at key milestones \u2014 order confirmed, driver assigned, driver en route, and delivery confirmed." },
       { q: "What payment methods are accepted?", a: "Flash accepts major credit and debit cards (Visa, Mastercard) as well as instant EFT. Your payment is held securely until delivery is confirmed \u2014 you're protected throughout the transaction." },
@@ -28,9 +29,9 @@ export const FAQ_SECTIONS = [
   {
     category: "For Drivers",
     items: [
-      { q: "What vehicle do I need to drive with Flash?", a: "Flash accepts cars, motorbikes, and bakkies. Your vehicle must be roadworthy, registered, and insured. You'll also need a valid South African driver's licence (Code 08 or above) and a smartphone to run the driver app." },
+      { q: "What vehicle do I need to drive with Flash?", a: "Flash accepts cars, motorbikes, and bakkies. Your vehicle must be roadworthy, registered, and insured. You'll also need a valid South African driver's licence (Code 08 or above) and an iPhone to run the Flash Driver app (Android is coming later)." },
       { q: "How much can I earn as a Flash driver?", a: "Earnings depend on the number of deliveries you complete and your city. Flash pays a per-delivery rate, and top-rated drivers receive access to priority orders and bonus incentives. Exact earnings figures are shared during onboarding." },
-      { q: "How quickly are driver earnings paid out?", a: "Every completed delivery credits your Flash wallet instantly. You can withdraw to your South African bank account at any time \u2014 there are no minimum withdrawal thresholds or holding periods." },
+      { q: "How are driver earnings paid out?", a: "Every completed delivery is added to your Flash wallet, where you can see your earnings. During the beta, Flash pays drivers\u2019 earnings directly into their South African bank account." },
       { q: "Can I choose my own hours?", a: "Yes. Flash drivers are independent and set their own availability. Go online when you want to take orders, and offline whenever you need to stop. There are no minimum hour requirements." },
     ],
   },
