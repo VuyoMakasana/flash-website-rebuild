@@ -1,5 +1,14 @@
 import { Link } from 'react-router-dom';
+import { SOCIAL } from '../config/social';
+import { IconInstagram, IconFacebook, IconTikTok, IconLinkedIn } from '../components/socialIcons';
 import './Footer.css';
+
+const SOCIAL_ICONS = {
+  instagram: IconInstagram,
+  facebook: IconFacebook,
+  tiktok: IconTikTok,
+  linkedin: IconLinkedIn,
+};
 
 const COMPANY = [
   { to: '/about', label: 'About' },
@@ -61,6 +70,26 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <span>&copy; {new Date().getFullYear()} FLASH. All rights reserved.</span>
+
+          <ul className="footer__social" aria-label="Flash on social media">
+            {SOCIAL.map(({ key, label, url }) => {
+              const Icon = SOCIAL_ICONS[key];
+              return (
+                <li key={key}>
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer__social-link"
+                    aria-label={`Flash on ${label} (opens in a new tab)`}
+                    title={label}
+                  >
+                    <Icon className="footer__social-icon" />
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </div>
     </footer>
