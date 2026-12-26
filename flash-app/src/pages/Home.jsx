@@ -1,6 +1,7 @@
 import Hero from '../sections/Hero';
 import WhyFlash from '../sections/WhyFlash';
 import HowItWorks from '../sections/HowItWorks';
+import Reviews from '../sections/Reviews';
 import Shopping from '../sections/Shopping';
 import Delivery from '../sections/Delivery';
 import Stores from '../sections/Stores';
@@ -22,6 +23,7 @@ export default function Home() {
       <Hero />
       <WhyFlash />
       <HowItWorks />
+      <Reviews />
       <Shopping />
       <Delivery />
       <Stores />
