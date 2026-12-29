@@ -61,7 +61,18 @@ export default function Nav() {
     <header className="nav">
       <div className="nav__bar">
         <div className="container nav__row">
-          <Link to="/" className="nav__wordmark">FLASH</Link>
+          <Link to="/" className="nav__wordmark" aria-label="FLASH home">
+            <picture>
+              <source srcSet="/brand/flash-wordmark.webp" type="image/webp" />
+              <img
+                src="/brand/flash-wordmark.png"
+                alt="FLASH"
+                width="604"
+                height="120"
+                decoding="async"
+              />
+            </picture>
+          </Link>
 
           <nav className="nav__links" aria-label="Primary">
             {LINKS.map((link) => (

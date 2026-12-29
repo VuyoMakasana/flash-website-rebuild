@@ -24,11 +24,19 @@
   gap: var(--space-6);
 }
 
+/* The FLASH wordmark image (public/brand/flash-wordmark.*), cut from the
+   official logo with a transparent background. Sized by height so it scales
+   with the screen: 18px on the smallest phones, 24px on wide screens. */
 .nav__wordmark {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-xl);
-  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  line-height: 0;
+}
+.nav__wordmark img {
+  display: block;
+  height: clamp(18px, 4.6vw, 24px);
+  width: auto;
 }
 
 .nav__links {

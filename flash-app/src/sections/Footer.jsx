@@ -40,7 +40,19 @@ export default function Footer() {
       <div className="container footer__inner">
         <div className="footer__top">
           <div>
-            <Link to="/" className="footer__wordmark">FLASH</Link>
+            <Link to="/" className="footer__wordmark" aria-label="FLASH home">
+              <picture>
+                <source srcSet="/brand/flash-logo-full.webp" type="image/webp" />
+                <img
+                  src="/brand/flash-logo-full.png"
+                  alt="FLASH. Fashion. Fast."
+                  width="878"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </Link>
             <p className="footer__location">
               Gqeberha, Port Elizabeth<br />South Africa<br />Now on iPhone (beta)
             </p>
