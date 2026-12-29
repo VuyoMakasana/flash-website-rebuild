@@ -19,11 +19,17 @@
   }
 }
 
+/* The full FLASH logo with its "Fashion. Fast." line
+   (public/brand/flash-logo-full.*), transparent background. */
 .footer__wordmark {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-2xl);
-  letter-spacing: 0.02em;
+  display: inline-block;
+  line-height: 0;
+}
+.footer__wordmark img {
+  display: block;
+  /* Wide enough that the "Fashion. Fast." line stays readable on phones. */
+  width: clamp(190px, 58vw, 240px);
+  height: auto;
 }
 
 .footer__location {
